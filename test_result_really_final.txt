@@ -1,0 +1,6 @@
+Testing with User: bhuvaneswari811@gmail.com
+Testing with Pass: pcdb**** (Length: 16)
+Attempting to connect to Gmail...
+
+FATAL ERROR:
+Exception raised (535, '5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34f6023933esm282730a91.14 - gsmtp'), check your credentials or email service configuration

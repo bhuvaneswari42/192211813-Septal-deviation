@@ -1,0 +1,10 @@
+Testing with User: bhuvaneswari811@gmail.com
+Testing with Pass: tesd**** (Length: 16)
+Attempting to connect to Gmail...
+
+FATAL ERROR:
+Exception raised (535, '5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-819c5edcf34sm644861b3a.67 - gsmtp'), check your credentials or email service configuration
+
+Troubleshooting:
+1. If error is 'Application-specific password required', your password is wrong.
+2. If error is 'Timeout', your Firewall/WiFi is blocking port 587.

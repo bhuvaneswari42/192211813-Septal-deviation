@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pymysql
+cryptography
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+ultralytics
+opencv-python
+numpy
+pillow
+firebase-admin

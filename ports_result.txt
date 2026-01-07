@@ -1,0 +1,6 @@
+DEBUG: Testing connection to smtp.gmail.com on Port 2525 (Alternative Port)...
+Testing connectivity to smtp.gmail.com...
+Port 587: CLOSED/BLOCKED - Error Code 10035
+Port 465: CLOSED/BLOCKED - Error Code 10035
+Port 25: CLOSED/BLOCKED - Error Code 10035
+Port 2525: CLOSED/BLOCKED - Error Code 10035
